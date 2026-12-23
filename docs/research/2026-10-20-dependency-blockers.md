@@ -216,3 +216,11 @@ Accept all three in `deny.toml` alongside the E list. 0387 is the only one with 
 attack; it is accepted as tolerable for a self-hosted bot with ephemeral voice keys and re-evaluated with the
 davey/openmls bump that also clears the libcrux set. Do not keep 0381 on the ignore list: cargo-deny would
 warn `advisory-not-detected`.
+
+## G. Re-check 2026-12-24 (for the CI advisory gate)
+
+| Advisory | Crate | Path | Reachable? | Fix |
+|---|---|---|---|---|
+| RUSTSEC-2026-0620 (2026-11-29), wrong scalar multiplication results in the AVX-512 backend | curve25519-dalek 4.1.3 | songbird 0.6.1 → davey 0.1.5 → openmls_basic_credential 0.5.0 / openmls_rust_crypto 0.5.1 → ed25519-dalek 2.2.0, x25519-dalek 2.0.1 | **No.** In 4.0.0–4.1.3 that backend is only compiled with a nightly toolchain; CI, cargo-dist and the Docker image build with stable | 5.1.0, needs ed25519-dalek 3 / x25519-dalek 3, so a davey/openmls bump |
+
+Accepted in `deny.toml`; re-evaluate with the davey/openmls bump from section F.
