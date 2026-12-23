@@ -6,6 +6,19 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.21.1] - 2026-12-24
+
+### Changed
+
+- Dependencies: rand 0.10.5, serde 1.0.230, serde_json 1.0.157, tokio 1.54.2 and
+  tracing-subscriber 0.3.24.
+
+### Security
+
+- serde_json 1.0.157 fixes RUSTSEC-2026-0649.
+- RUSTSEC-2026-0620 (curve25519-dalek, through songbird) has no fix Lyra can use yet.
+  It only affects builds made with a nightly compiler, which the releases are not.
+
 ## [0.21.0] - 2026-11-26
 
 ### Changed
