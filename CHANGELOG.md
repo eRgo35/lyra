@@ -6,6 +6,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+
+- Home page at <https://lyra.c2yz.com>, published from `pages/` with GitHub Pages.
+
+### Changed
+
+- New logo: a robot head shaped like a note, with equalizer bars.
+
 ## [0.21.1] - 2026-12-24
 
 ### Changed

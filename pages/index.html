@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="description" content="Lyra is a self-hosted Discord music bot written in Rust. One binary, one .env file, no database.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta property="og:title" content="Lyra: your own music bot for Discord">
+<meta property="og:description" content="A self-hosted Discord music bot written in Rust. One binary, one .env file, no database.">
+<meta property="og:image" content="https://lyra.c2yz.com/img/social-preview.png">
+<meta property="og:url" content="https://lyra.c2yz.com/">
+<meta name="twitter:card" content="summary_large_image">
+<title>Lyra: your own music bot for Discord</title>
+<link rel="canonical" href="https://lyra.c2yz.com/">
+<link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+<script>(function(){try{var t=localStorage.getItem('lyra-theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch(e){}})();</script>
+<link rel="stylesheet" href="/site.css">
+</head>
+<body>
+
+<header class="wrap top">
+  <a class="brand" href="#top"><img src="/img/icon.svg" alt=""><span>Lyra</span></a>
+  <nav class="nav" aria-label="Main">
+    <div class="links"><a href="#commands">Commands</a><a href="#get">Self-host</a></div>
+    <button class="icon-btn" type="button" id="theme" aria-label="Switch between light and dark" title="Light or dark">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M2 12h2.5M19.5 12H22M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+    <a class="btn btn-dark" href="https://github.com/eRgo35/lyra">GitHub</a>
+  </nav>
+</header>
+
+<main>
+<section id="top" class="wrap hero">
+  <div class="hero-text">
+    <h1>Your own music bot for Discord.</h1>
+    <p class="lede">One binary, one <code>.env</code> file, no database. Lyra runs on your machine and plays in your voice channels.</p>
+    <div class="actions">
+      <a class="btn btn-primary" href="#get">Run it yourself</a>
+      <a class="btn btn-secondary" href="#commands">See the commands</a>
+    </div>
+  </div>
+  <div class="hero-art">
+    <div class="chat" role="img" aria-label="Example: someone types /nowplaying and Lyra answers with the current track and its progress">
+      <p class="said"><b>/nowplaying</b></p>
+      <div class="reply">
+        <img src="/img/icon.svg" alt="">
+        <div class="embed">
+          <span class="label">Now playing</span>
+          <strong>Clair de Lune</strong>
+          <span>by Claude Debussy</span>
+          <span class="bar"><i></i></span>
+          <span class="time">01:52 / 05:04</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="commands" class="wrap features">
+  <h2 class="h2">Every command, with a slash or a prefix.</h2>
+  <dl>
+    <div><dt>/play</dt><dd>A search, a link, a YouTube playlist or a Spotify link. Anything <code class="k">yt-dlp</code> understands.</dd></div>
+    <div><dt>/queue</dt><dd>See what is next, then <code class="k">shuffle</code>, <code class="k">move</code>, <code class="k">remove</code> or <code class="k">jump</code>.</dd></div>
+    <div><dt>/seek</dt><dd>Go to <code class="k">1:30</code>, or back 15 seconds with <code class="k">-15</code>.</dd></div>
+    <div><dt>/lyrics</dt><dd>For the current track, or any song you name.</dd></div>
+    <div><dt>/soundboard</dt><dd>Your server’s own sounds as buttons, played on top of the music.</dd></div>
+  </dl>
+  <p class="more"><a href="https://github.com/eRgo35/lyra#commands">All commands and aliases</a></p>
+</section>
+
+<section class="night">
+  <div class="wrap night-in">
+    <img src="/img/icon.svg" alt="" width="260" height="260">
+    <div class="night-text">
+      <h2 class="h2">The next track is ready before this one ends.</h2>
+      <p>Lyra downloads the next track in the queue as soon as the current one starts, and keeps played tracks in a cache on your disk.</p>
+    </div>
+  </div>
+</section>
+
+<section class="wrap steps">
+  <h2 class="h2">From a bot token to a voice channel.</h2>
+  <div class="steps-grid">
+    <div><h3>Create the bot</h3><p>Add an application in Discord’s <a href="https://discord.com/developers/applications">Developer Portal</a>, copy the bot token and turn on Message Content Intent.</p></div>
+    <div><h3>Invite it</h3><p>Open the invite link from the <a href="https://github.com/eRgo35/lyra#quick-start">quick start</a> with your application’s ID in it.</p></div>
+    <div><h3>Start Lyra</h3><p>Put the token and a prefix in <code class="k">.env</code>, start Lyra, join a voice channel and type <code class="k">/play</code>.</p></div>
+  </div>
+</section>
+
+<section id="get" class="wrap get">
+  <h2 class="h2">Get Lyra</h2>
+  <div class="get-grid">
+    <div class="get-card">
+      <h3>Docker</h3>
+      <p>The easiest way to keep it running. The image includes yt-dlp and ffmpeg, for x86_64 and arm64. Fill in <code class="k">.env</code> before the last line.</p>
+      <pre tabindex="0"><code>git clone https://github.com/eRgo35/lyra
+cd lyra
+cp .env.example .env
+docker compose up -d</code></pre>
+    </div>
+    <div class="get-card">
+      <h3>Linux installer</h3>
+      <p>A prebuilt x86_64 binary from the latest release. You install <code class="k">yt-dlp</code> yourself.</p>
+      <pre tabindex="0"><code>curl --proto '=https' --tlsv1.2 -LsSf \
+  https://github.com/eRgo35/lyra/releases/latest/download/lyra-installer.sh | sh</code></pre>
+    </div>
+  </div>
+  <p class="more"><a href="https://github.com/eRgo35/lyra#building-from-source">Build it from source</a></p>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <p>Lyra is made by <a href="https://c2yz.com">Michał Czyż</a>. Open source under the MIT license.</p>
+    <nav aria-label="Footer"><a href="https://github.com/eRgo35/lyra/blob/senpai/CHANGELOG.md">Changelog</a><a href="https://github.com/eRgo35/lyra/issues">Issues</a><a href="https://github.com/eRgo35/lyra/security">Security</a></nav>
+  </div>
+</footer>
+
+<script>
+document.getElementById('theme').addEventListener('click',function(){
+  var d=document.documentElement;
+  var dark=d.dataset.theme ? d.dataset.theme==='dark' : matchMedia('(prefers-color-scheme: dark)').matches;
+  d.dataset.theme=dark?'light':'dark';
+  try{localStorage.setItem('lyra-theme',d.dataset.theme)}catch(e){}
+});
+</script>
+</body>
+</html>
