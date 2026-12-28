@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="description" content="The terms for using the Lyra Discord bot.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Terms of service · Lyra</title>
+<link rel="canonical" href="https://lyra.c2yz.com/tos">
+<link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+<script>(function(){try{var t=localStorage.getItem('lyra-theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch(e){}})();</script>
+<link rel="stylesheet" href="/site.css">
+</head>
+<body>
+
+<header class="wrap top">
+  <a class="brand" href="/"><img src="/img/icon.svg" alt=""><span>Lyra</span></a>
+  <nav class="nav" aria-label="Main">
+    <button class="icon-btn" type="button" id="theme" aria-label="Switch between light and dark" title="Light or dark">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M2 12h2.5M19.5 12H22M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+    <a class="btn btn-dark" href="https://github.com/eRgo35/lyra">GitHub</a>
+  </nav>
+</header>
+
+<main class="wrap text">
+<h1 class="h2">Terms of service</h1>
+<p>Last updated 28 December 2026</p>
+
+<p>These terms cover the Lyra bot run by <a href="https://c2yz.com">Michał Czyż</a> (application ID 1091693688142450708). Lyra is open source, and other people can run their own copy. For those, whoever runs the copy is responsible, not me.</p>
+<p>By using Lyra or adding it to a server, you agree to them. If you don’t agree, don’t use Lyra, and remove it from your server.</p>
+
+<h2>Using Lyra</h2>
+<ul>
+<li>Follow <a href="https://discord.com/terms">Discord’s terms</a> and <a href="https://discord.com/guidelines">community guidelines</a>, including the minimum age for your country.</li>
+<li>Don’t use Lyra to break the law, harass people or spam.</li>
+<li>Don’t try to overload it, break into it or get around its limits.</li>
+</ul>
+
+<h2>Music and other content</h2>
+<p>Lyra plays what you ask it to, from other sites. You are responsible for having the right to play it, and for following the terms of the site it comes from. The same goes for sounds you add to the soundboard.</p>
+<p>Lyra is not affiliated with Discord, YouTube, Spotify or the other services it uses. Their answers can be wrong or missing. Don’t rely on Lyra’s weather, METAR or TAF for flying or for safety.</p>
+
+<h2>No guarantees</h2>
+<p>Lyra is free and provided as it is, without any warranty. It can be offline, lose data such as reminders, change or shut down at any time. As far as the law allows, I am not liable for damage that comes from using it.</p>
+<p>I can block a user or a server that breaks these terms.</p>
+
+<h2>Privacy</h2>
+<p>The <a href="/privacy">privacy policy</a> says what Lyra stores and how to have it deleted.</p>
+
+<h2>Source code</h2>
+<p>Lyra’s <a href="https://github.com/eRgo35/lyra">source code</a> is under the MIT license, which has its own terms.</p>
+
+<h2>Changes and contact</h2>
+<p>If these terms change, the new version appears here with a new date. Questions go to <a href="mailto:mike@c2yz.com">mike@c2yz.com</a>.</p>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <p>Lyra is made by <a href="https://c2yz.com">Michał Czyż</a>. Open source under the MIT license.</p>
+    <nav aria-label="Footer"><a href="/privacy">Privacy</a><a href="/tos">Terms</a><a href="https://github.com/eRgo35/lyra/blob/senpai/CHANGELOG.md">Changelog</a><a href="https://github.com/eRgo35/lyra/issues">Issues</a><a href="https://github.com/eRgo35/lyra/security">Security</a></nav>
+  </div>
+</footer>
+
+<script>
+document.getElementById('theme').addEventListener('click',function(){
+  var d=document.documentElement;
+  var dark=d.dataset.theme ? d.dataset.theme==='dark' : matchMedia('(prefers-color-scheme: dark)').matches;
+  d.dataset.theme=dark?'light':'dark';
+  try{localStorage.setItem('lyra-theme',d.dataset.theme)}catch(e){}
+});
+</script>
+</body>
+</html>

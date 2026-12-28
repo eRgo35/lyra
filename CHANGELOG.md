@@ -9,6 +9,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Added
 
 - Home page at <https://lyra.c2yz.com>, published from `pages/` with GitHub Pages.
+- [Privacy policy](https://lyra.c2yz.com/privacy) and [terms of service](https://lyra.c2yz.com/tos).
 
 ### Changed
 
