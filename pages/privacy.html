@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="description" content="What the Lyra Discord bot stores, what it sends to other services and how to have it deleted.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Privacy policy · Lyra</title>
+<link rel="canonical" href="https://lyra.c2yz.com/privacy">
+<link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+<script>(function(){try{var t=localStorage.getItem('lyra-theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch(e){}})();</script>
+<link rel="stylesheet" href="/site.css">
+</head>
+<body>
+
+<header class="wrap top">
+  <a class="brand" href="/"><img src="/img/icon.svg" alt=""><span>Lyra</span></a>
+  <nav class="nav" aria-label="Main">
+    <button class="icon-btn" type="button" id="theme" aria-label="Switch between light and dark" title="Light or dark">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M2 12h2.5M19.5 12H22M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+    <a class="btn btn-dark" href="https://github.com/eRgo35/lyra">GitHub</a>
+  </nav>
+</header>
+
+<main class="wrap text">
+<h1 class="h2">Privacy policy</h1>
+<p>Last updated 28 December 2026</p>
+
+<p>This policy covers the Lyra bot run by <a href="https://c2yz.com">Michał Czyż</a> (application ID 1091693688142450708). Lyra is open source, and other people can run their own copy. For those, whoever runs the copy is responsible, not me.</p>
+<p>Lyra has no ads and no analytics, and does not sell your data. It stores only what a feature needs to work.</p>
+
+<h2>What Lyra stores</h2>
+<ul>
+<li><b>Reminders:</b> your Discord user ID, the channel, the text, and when it was set and is due. Deleted when the reminder is delivered or you cancel it.</li>
+<li><b>Soundboard sounds:</b> the server ID, the sound’s name and source, and the Discord user ID of whoever added it. Deleted when the sound is removed.</li>
+<li><b>Audio cache:</b> recently played tracks, their details, and recent searches, without who asked for them. The oldest tracks are deleted as the cache fills up.</li>
+<li><b>Logs:</b> the names of commands that were run, and errors. An error can include what was typed in the command, such as a search.</li>
+</ul>
+
+<h2>What Lyra reads</h2>
+<p>Discord sends Lyra the messages in channels it can see, and direct messages to it, so that it can spot commands starting with its prefix. Messages that are not commands are not saved. Lyra also sees who is in voice channels, to join yours and to leave when it is empty. This stays in memory only.</p>
+<p>Lyra plays audio into voice channels. It does not record them.</p>
+
+<h2>What Lyra sends to other services</h2>
+<p>Some commands need another service to answer. Lyra sends it what you typed, but not your Discord name or ID.</p>
+<ul>
+<li><b>Music:</b> YouTube, Spotify, or the site you link to. Lyrics come from lrclib.net.</li>
+<li><b>Lookups:</b> Open-Meteo (weather), aviationweather.gov (METAR and TAF), rdap.org and domain and network registries (domains and IP addresses), dictionaryapi.dev, Urban Dictionary and bible-api.com.</li>
+<li><b>Minecraft:</b> Mojang, mcsrvstat.us and mc-heads.net.</li>
+<li><b>QR codes:</b> the text goes to api.qrserver.com, which draws the image. Don’t put secrets in one.</li>
+</ul>
+<p>Everything you do in Discord is also covered by <a href="https://discord.com/privacy">Discord’s privacy policy</a>.</p>
+
+<h2>Deleting your data</h2>
+<p><code class="k">remind list</code> and <code class="k">remind cancel</code> show and delete your reminders. <code class="k">soundboard remove</code> deletes a sound you added. Removing Lyra from a server does not delete that server’s sounds by itself.</p>
+<p>To have anything else deleted, or to ask what is stored about you, write to <a href="mailto:mike@c2yz.com">mike@c2yz.com</a> with your Discord user ID or the server ID. Copies in backups can remain for a while after that.</p>
+
+<h2>Changes</h2>
+<p>If this policy changes, the new version appears here with a new date. Older versions are in the <a href="https://github.com/eRgo35/lyra/commits/senpai/pages/privacy.html">history on GitHub</a>.</p>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <p>Lyra is made by <a href="https://c2yz.com">Michał Czyż</a>. Open source under the MIT license.</p>
+    <nav aria-label="Footer"><a href="/privacy">Privacy</a><a href="/tos">Terms</a><a href="https://github.com/eRgo35/lyra/blob/senpai/CHANGELOG.md">Changelog</a><a href="https://github.com/eRgo35/lyra/issues">Issues</a><a href="https://github.com/eRgo35/lyra/security">Security</a></nav>
+  </div>
+</footer>
+
+<script>
+document.getElementById('theme').addEventListener('click',function(){
+  var d=document.documentElement;
+  var dark=d.dataset.theme ? d.dataset.theme==='dark' : matchMedia('(prefers-color-scheme: dark)').matches;
+  d.dataset.theme=dark?'light':'dark';
+  try{localStorage.setItem('lyra-theme',d.dataset.theme)}catch(e){}
+});
+</script>
+</body>
+</html>
