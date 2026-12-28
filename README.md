@@ -1,23 +1,33 @@
-<div align="center">
+<p align="center">
+  <img src="docs/images/readme/hero.svg" width="100%" alt="Lyra, a self-hosted Discord music bot: plays in your voice channels, runs on your machine. One binary, one .env file, no database.">
+</p>
 
-<picture>
-  <source srcset="assets/lyra.svg" type="image/svg+xml" />
-  <img src="assets/lyra-512.png" alt="Lyra logo" width="160" height="160" />
-</picture>
+<p align="center">
+  <a href="https://github.com/eRgo35/lyra/actions/workflows/ci.yml"><img src="https://github.com/eRgo35/lyra/actions/workflows/ci.yml/badge.svg?branch=senpai" alt="CI"></a>
+  <a href="https://github.com/eRgo35/lyra/releases/latest"><img src="https://img.shields.io/github/v/release/eRgo35/lyra" alt="Latest release"></a>
+  <a href="LICENSE.md"><img src="https://img.shields.io/github/license/eRgo35/lyra" alt="License: MIT"></a>
+  <a href="Cargo.toml"><img src="https://img.shields.io/badge/rust-edition%202021-orange?logo=rust" alt="Rust edition 2021"></a>
+  <a href="https://lyra.c2yz.com"><img src="https://img.shields.io/badge/homepage-lyra.c2yz.com-ff3a61" alt="Homepage"></a>
+</p>
+
+<p align="center">
+  <a href="#quick-start"><b>Quick start</b></a> ·
+  <a href="#configuration">Configuration</a> ·
+  <a href="#commands">Commands</a> ·
+  <a href="#building-from-source">Building</a> ·
+  <a href="CONTRIBUTING.md">Contributing</a> ·
+  <a href="CHANGELOG.md">Changelog</a>
+</p>
+
+<p align="center">
+  <img src="docs/images/readme/showcase.svg" width="100%" alt="Three of Lyra's replies: nowplaying with a progress bar, queue with the next tracks, and soundboard show with a server's sounds as buttons">
+</p>
+
+<p align="center"><sub>Drawn from the replies Lyra sends in Discord, with example tracks and sounds.</sub></p>
 
 # Lyra
 
 **A self-hosted Discord music bot written in Rust.**
-
-[![CI](https://github.com/eRgo35/lyra/actions/workflows/ci.yml/badge.svg?branch=senpai)](https://github.com/eRgo35/lyra/actions/workflows/ci.yml)
-[![Latest release](https://img.shields.io/github/v/release/eRgo35/lyra)](https://github.com/eRgo35/lyra/releases/latest)
-[![License: MIT](https://img.shields.io/github/license/eRgo35/lyra)](LICENSE.md)
-[![Rust edition 2021](https://img.shields.io/badge/rust-edition%202021-orange?logo=rust)](Cargo.toml)
-[![Homepage](https://img.shields.io/badge/homepage-lyra.c2yz.com-ff3a61)](https://lyra.c2yz.com)
-
-[Quick start](#quick-start) · [Configuration](#configuration) · [Commands](#commands) · [Building](#building-from-source) · [Contributing](CONTRIBUTING.md) · [Changelog](CHANGELOG.md)
-
-</div>
 
 Lyra is a Discord bot you run yourself: one binary, one `.env` file, no database and no
 third-party bot service in the middle. Point it at a Discord application token and it plays
@@ -38,6 +48,12 @@ music in your voice channels. It runs on a desktop, a VPS or anything else that 
 - **Edit tracking:** edit your prefix command message (within an hour) and the bot updates its reply.
 - A few **utility commands** (dice, QR codes, dictionary, Bible verses, uptime, ...).
 - **Self-hosted and key-free:** the only secret is your Discord bot token.
+
+## How it works
+
+<p align="center">
+  <img src="docs/images/readme/how-it-works.svg" width="100%" alt="You type play with a search, a link or a playlist. yt-dlp finds the track, and the audio cache downloads the next one early. Lyra decodes it and plays it in your voice channel. The cache, sounds and reminders are files on your own disk.">
+</p>
 
 ## Requirements
 
